@@ -17,8 +17,8 @@ HEY's database. It is stateless: it keeps no accounts, no watchlists and no mess
 
 ## Why Robinhood Chain only
 
-HEY researches Robinhood Chain (chain id `4663`, CAIP-2 `eip155:4663`) and nothing else. The bot
-asks HEY about chain 4663 only; a CAIP-10 address on another chain (`eip155:8453:0x…`) is refused
+The bot asks HEY about Robinhood Chain only (chain id `4663`, CAIP-2 `eip155:4663`), HEY's home
+chain and the API's default; a CAIP-10 address on another chain (`eip155:8453:0x…`) is refused
 with HEY's `unsupported_chain` wording, before anything is sent to HEY.
 
 ## Install
